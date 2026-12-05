@@ -5,6 +5,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Find trusted local professionals for your everyday service needs with FixIt.">
     <title>FixIt | Local Service Booking</title>
     <link rel="stylesheet" href="css/global.css">
     <script src="js/app.js" defer></script>
@@ -14,20 +15,20 @@
 
     <header class="site-header">
 
-        <a href="#top" class="logo">FixIt.</a>
+        <a href="index.html" class="logo">FixIt.</a>
 
         <div class="header-actions">
 
             <nav class="navbar">
-                <a href="#services" data-en="Services" data-bn="সেবাসমূহ">Services</a>
-                <a href="#how-it-works" data-en="How It Works" data-bn="যেভাবে কাজ করে">How It Works</a>
-                <a href="#provider" data-en="Become a Provider" data-bn="সেবাদাতা হিসেবে যুক্ত হোন">Become a Provider</a>
+                <a href="pages/services.html" data-en="Services" data-bn="সেবাসমূহ">Services</a>
+                <a href="pages/how-it-works.html" data-en="How It Works" data-bn="যেভাবে কাজ করে">How It Works</a>
+                <a href="pages/register.html" data-en="Become a Provider" data-bn="সেবাদাতা হন">Become a Provider</a>
             </nav>
 
             <div class="language-selector">
 
                 <button class="language-button" id="languageButton" type="button" aria-expanded="false" aria-controls="languageMenu">
-                    <span id="selectedLanguage">English</span>
+                    <span id="selectedLanguage">Language</span>
                     <span aria-hidden="true">⌄</span>
                 </button>
 
@@ -42,7 +43,7 @@
 
     </header>
 
-    <main id="top">
+    <main>
 
         <section class="hero">
 
@@ -58,46 +59,108 @@
                 Book trusted local professionals for your everyday needs.
             </p>
 
-            <a href="#services" class="primary-link" data-en="Explore Services" data-bn="সেবাসমূহ দেখুন">
+            <a href="pages/services.html" class="primary-link" data-en="Explore Services" data-bn="সেবাসমূহ দেখুন">
                 Explore Services
             </a>
 
         </section>
 
-        <section class="content-section" id="services">
+        <section class="content-section">
 
-            <p class="eyebrow" data-en="EXPLORE SERVICES" data-bn="সেবাসমূহ দেখুন">EXPLORE SERVICES</p>
+            <p class="eyebrow" data-en="EXPLORE SERVICES" data-bn="সেবাসমূহ দেখুন">
+                EXPLORE SERVICES
+            </p>
 
-            <h2 data-en="Popular Services" data-bn="জনপ্রিয় সেবাসমূহ">Popular Services</h2>
+            <h2 data-en="Popular Services" data-bn="জনপ্রিয় সেবাসমূহ">
+                Popular Services
+            </h2>
 
             <p data-en="Find the right service for your needs." data-bn="আপনার প্রয়োজন অনুযায়ী সেবা খুঁজে নিন।">
                 Find the right service for your needs.
             </p>
 
+            <div class="service-grid">
+
+                <article class="service-card">
+                    <img src="assets/images/electrician.jpg" alt="Electrician service" loading="lazy">
+                    <h3 data-en="Electrician" data-bn="ইলেকট্রিশিয়ান">Electrician</h3>
+                    <p data-en="Electrical installation and repair." data-bn="বৈদ্যুতিক স্থাপন ও মেরামত।">Electrical installation and repair.</p>
+                </article>
+
+                <article class="service-card">
+                    <img src="assets/images/plumber.jpg" alt="Plumber service" loading="lazy">
+                    <h3 data-en="Plumber" data-bn="প্লাম্বার">Plumber</h3>
+                    <p data-en="Water pipes and plumbing solutions." data-bn="পানির পাইপ ও প্লাম্বিং সমাধান।">Water pipes and plumbing solutions.</p>
+                </article>
+
+                <article class="service-card">
+                    <img src="assets/images/ac-repair.jpg" alt="AC repair service" loading="lazy">
+                    <h3 data-en="AC Repair" data-bn="এসি মেরামত">AC Repair</h3>
+                    <p data-en="AC servicing and installation." data-bn="এসি সার্ভিসিং ও স্থাপন।">AC servicing and installation.</p>
+                </article>
+
+                <article class="service-card">
+                    <img src="assets/images/computer-repair.jpg" alt="Computer repair service" loading="lazy">
+                    <h3 data-en="Computer Repair" data-bn="কম্পিউটার মেরামত">Computer Repair</h3>
+                    <p data-en="Computer troubleshooting and repair." data-bn="কম্পিউটার সমস্যা সমাধান ও মেরামত।">Computer troubleshooting and repair.</p>
+                </article>
+
+            </div>
+
+            <a href="pages/services.html" class="primary-link" data-en="View All Services" data-bn="সব সেবা দেখুন">
+                View All Services
+            </a>
+
         </section>
 
-        <section class="content-section" id="how-it-works">
+        <section class="content-section">
 
-            <p class="eyebrow" data-en="SIMPLE PROCESS" data-bn="সহজ প্রক্রিয়া">SIMPLE PROCESS</p>
+            <p class="eyebrow" data-en="SIMPLE PROCESS" data-bn="সহজ প্রক্রিয়া">
+                SIMPLE PROCESS
+            </p>
 
-            <h2 data-en="How FixIt Works" data-bn="FixIt যেভাবে কাজ করে">How FixIt Works</h2>
+            <h2 data-en="How FixIt Works" data-bn="FixIt যেভাবে কাজ করে">
+                How FixIt Works
+            </h2>
+
+            <p data-en="Search for a service, choose a professional and send your booking request." data-bn="সেবা খুঁজুন, পেশাজীবী নির্বাচন করুন এবং বুকিং রিকোয়েস্ট পাঠান।">
+                Search for a service, choose a professional and send your booking request.
+            </p>
+
+            <a href="pages/how-it-works.html" class="primary-link" data-en="Learn More" data-bn="আরও জানুন">
+                Learn More
+            </a>
 
         </section>
 
-        <section class="content-section" id="provider">
+        <section class="content-section">
 
-            <p class="eyebrow" data-en="JOIN FIXIT" data-bn="FixIt-এ যুক্ত হোন">JOIN FIXIT</p>
+            <p class="eyebrow" data-en="JOIN FIXIT" data-bn="FixIt-এ যুক্ত হোন">
+                JOIN FIXIT
+            </p>
 
-            <h2 data-en="Become a Service Provider" data-bn="সেবাদাতা হিসেবে যুক্ত হোন">Become a Service Provider</h2>
+            <h2 data-en="Become a Service Provider" data-bn="সেবাদাতা হিসেবে যুক্ত হোন">
+                Become a Service Provider
+            </h2>
+
+            <p data-en="Grow your service business and connect with more customers." data-bn="আপনার সার্ভিস ব্যবসা বাড়ান এবং আরও কাস্টমারের সঙ্গে যুক্ত হোন।">
+                Grow your service business and connect with more customers.
+            </p>
+
+            <a href="pages/register.html" class="primary-link" data-en="Join as a Provider" data-bn="সেবাদাতা হিসেবে যোগ দিন">
+                Join as a Provider
+            </a>
 
         </section>
 
     </main>
 
     <footer class="site-footer">
+
         <p data-en="© 2026 FixIt. All rights reserved." data-bn="© ২০২৬ FixIt. সর্বস্বত্ব সংরক্ষিত।">
             © 2026 FixIt. All rights reserved.
         </p>
+
     </footer>
 
 </body>

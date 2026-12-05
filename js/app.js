@@ -21,7 +21,7 @@ function setLanguage(language) {
 
     document.documentElement.lang = selected;
 
-    selectedLanguage.textContent = selected === "bn" ? "বাংলা" : "English";
+    selectedLanguage.textContent = "Language";
 
     document.title = selected === "bn"
         ? "FixIt | স্থানীয় সেবা বুকিং"
