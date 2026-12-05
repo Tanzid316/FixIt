@@ -7,6 +7,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>FixIt | Local Service Booking</title>
     <link rel="stylesheet" href="css/global.css">
+    <script src="js/app.js" defer></script>
 </head>
 
 <body>
@@ -15,11 +16,29 @@
 
         <a href="#top" class="logo">FixIt.</a>
 
-        <nav class="navbar">
-            <a href="#services">Services / সেবাসমূহ</a>
-            <a href="#how-it-works">How It Works / যেভাবে কাজ করে</a>
-            <a href="#provider">Become a Provider / সেবাদাতা হন</a>
-        </nav>
+        <div class="header-actions">
+
+            <nav class="navbar">
+                <a href="#services" data-en="Services" data-bn="সেবাসমূহ">Services</a>
+                <a href="#how-it-works" data-en="How It Works" data-bn="যেভাবে কাজ করে">How It Works</a>
+                <a href="#provider" data-en="Become a Provider" data-bn="সেবাদাতা হিসেবে যুক্ত হোন">Become a Provider</a>
+            </nav>
+
+            <div class="language-selector">
+
+                <button class="language-button" id="languageButton" type="button" aria-expanded="false" aria-controls="languageMenu">
+                    <span id="selectedLanguage">English</span>
+                    <span aria-hidden="true">⌄</span>
+                </button>
+
+                <div class="language-menu" id="languageMenu" hidden>
+                    <button type="button" data-set-language="en">English</button>
+                    <button type="button" data-set-language="bn">বাংলা</button>
+                </div>
+
+            </div>
+
+        </div>
 
     </header>
 
@@ -27,60 +46,58 @@
 
         <section class="hero">
 
-            <p class="eyebrow">
+            <p class="eyebrow" data-en="LOCAL SERVICE BOOKING PLATFORM" data-bn="স্থানীয় সেবা বুকিং প্ল্যাটফর্ম">
                 LOCAL SERVICE BOOKING PLATFORM
             </p>
 
-            <h1>
-                Find the right expert.
-                <br>
-                Get it fixed.
+            <h1 data-en="Find the right expert. Get it fixed." data-bn="সঠিক সেবাদাতা খুঁজুন। সমস্যার সমাধান করুন।">
+                Find the right expert. Get it fixed.
             </h1>
 
-            <p class="hero-bangla" lang="bn">
-                সঠিক সার্ভিস খুঁজুন, সহজেই সমাধান পান।
-            </p>
-
-            <p class="hero-description">
+            <p class="hero-description" data-en="Book trusted local professionals for your everyday needs." data-bn="আপনার দৈনন্দিন প্রয়োজনের জন্য নির্ভরযোগ্য স্থানীয় পেশাজীবী বুক করুন।">
                 Book trusted local professionals for your everyday needs.
             </p>
 
-            <a href="#services" class="primary-link">
-                Explore Services / সার্ভিস দেখুন
+            <a href="#services" class="primary-link" data-en="Explore Services" data-bn="সেবাসমূহ দেখুন">
+                Explore Services
             </a>
 
         </section>
 
         <section class="content-section" id="services">
 
-            <p class="eyebrow">EXPLORE SERVICES</p>
+            <p class="eyebrow" data-en="EXPLORE SERVICES" data-bn="সেবাসমূহ দেখুন">EXPLORE SERVICES</p>
 
-            <h2>Popular Services / জনপ্রিয় সেবাসমূহ</h2>
+            <h2 data-en="Popular Services" data-bn="জনপ্রিয় সেবাসমূহ">Popular Services</h2>
 
-            <p>Find the right service for your needs.</p>
+            <p data-en="Find the right service for your needs." data-bn="আপনার প্রয়োজন অনুযায়ী সেবা খুঁজে নিন।">
+                Find the right service for your needs.
+            </p>
 
         </section>
 
         <section class="content-section" id="how-it-works">
 
-            <p class="eyebrow">SIMPLE PROCESS</p>
+            <p class="eyebrow" data-en="SIMPLE PROCESS" data-bn="সহজ প্রক্রিয়া">SIMPLE PROCESS</p>
 
-            <h2>How FixIt Works / যেভাবে FixIt কাজ করে</h2>
+            <h2 data-en="How FixIt Works" data-bn="FixIt যেভাবে কাজ করে">How FixIt Works</h2>
 
         </section>
 
         <section class="content-section" id="provider">
 
-            <p class="eyebrow">JOIN FIXIT</p>
+            <p class="eyebrow" data-en="JOIN FIXIT" data-bn="FixIt-এ যুক্ত হোন">JOIN FIXIT</p>
 
-            <h2>Become a Service Provider / সেবাদাতা হিসেবে যুক্ত হোন</h2>
+            <h2 data-en="Become a Service Provider" data-bn="সেবাদাতা হিসেবে যুক্ত হোন">Become a Service Provider</h2>
 
         </section>
 
     </main>
 
     <footer class="site-footer">
-        <p>© 2026 FixIt. All rights reserved.</p>
+        <p data-en="© 2026 FixIt. All rights reserved." data-bn="© ২০২৬ FixIt. সর্বস্বত্ব সংরক্ষিত।">
+            © 2026 FixIt. All rights reserved.
+        </p>
     </footer>
 
 </body>
