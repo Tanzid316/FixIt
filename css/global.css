@@ -1,0 +1,57 @@
+
+/* FixIt Global Styles */
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+
+    font-family: Arial, sans-serif;
+
+    background-color: #FFFFFF;
+    color: #111111;
+}
+
+/* Main Content */
+
+.intro {
+    width: 100%;
+    min-height: 100vh;
+
+    padding: 48px 6%;
+
+    background: transparent;
+    border: none;
+    border-radius: 0;
+}
+
+/* Heading */
+
+h1 {
+    font-size: clamp(32px, 4vw, 52px);
+    margin-bottom: 16px;
+}
+
+/* English Text */
+
+.tagline {
+    color: #555555;
+    font-size: 20px;
+}
+
+/* Bengali Text */
+
+[lang="bn"] {
+    font-family: "Noto Sans Bengali", "Nirmala UI", sans-serif;
+    font-size: 18px;
+}
