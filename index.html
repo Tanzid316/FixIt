@@ -1,5 +1,7 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,12 +10,15 @@
     <link rel="stylesheet" href="css/pages/home.css">
     <script src="js/app.js" defer></script>
 </head>
+
 <body>
 
     <header class="site-header">
+
         <a href="index.html" class="brand">FixIt.</a>
 
         <div class="header-actions">
+
             <nav class="navbar">
                 <a class="nav-link" href="pages/services.html" data-en="Services" data-bn="সেবাসমূহ">Services</a>
                 <a class="nav-link" href="pages/how-it-works.html" data-en="How It Works" data-bn="যেভাবে কাজ করে">How It Works</a>
@@ -21,6 +26,7 @@
             </nav>
 
             <div class="language-selector">
+
                 <button class="language-button" id="languageButton" type="button" aria-expanded="false" aria-controls="languageMenu">
                     <span id="selectedLanguage">Language</span>
                     <span class="language-chevron">⌄</span>
@@ -30,13 +36,19 @@
                     <button type="button" data-set-language="en">English</button>
                     <button type="button" data-set-language="bn">বাংলা</button>
                 </div>
+
             </div>
+
         </div>
+
     </header>
 
     <main>
+
         <section class="home-hero">
+
             <div class="home-hero-copy">
+
                 <p class="eyebrow" data-en="LOCAL SERVICE BOOKING PLATFORM" data-bn="স্থানীয় সেবা বুকিং প্ল্যাটফর্ম">
                     LOCAL SERVICE BOOKING PLATFORM
                 </p>
@@ -50,19 +62,136 @@
                 </p>
 
                 <div class="hero-actions">
+
                     <a href="pages/services.html" class="button button-primary" data-en="Explore Services" data-bn="সেবাসমূহ দেখুন">
                         Explore Services
                     </a>
+
                 </div>
+
             </div>
 
             <div class="home-hero-empty"></div>
+
         </section>
 
         <section class="home-services-preview">
-            <p class="section-label" data-en="EXPLORE SERVICES" data-bn="সেবাসমূহ দেখুন">EXPLORE SERVICES</p>
+
+            <div class="home-services-heading">
+
+                <div>
+                    <p class="section-label" data-en="EXPLORE SERVICES" data-bn="সেবাসমূহ দেখুন">
+                        EXPLORE SERVICES
+                    </p>
+
+                    <h2 class="home-services-title" data-en="Explore by category" data-bn="ক্যাটাগরি অনুযায়ী সেবা খুঁজুন">
+                        Explore by category
+                    </h2>
+
+                    <p class="home-services-description" data-en="Choose a service to find the right local professional." data-bn="সঠিক স্থানীয় পেশাজীবী খুঁজতে একটি সেবা নির্বাচন করুন।">
+                        Choose a service to find the right local professional.
+                    </p>
+                </div>
+
+                <a href="pages/services.html" class="text-link">
+                    <span data-en="View all services" data-bn="সব সেবা দেখুন">View all services</span>
+                    <span>↗</span>
+                </a>
+
+            </div>
+
+            <div class="service-grid home-service-grid">
+
+                <a class="service-card" href="pages/services.html?category=electrician">
+
+                    <div class="service-image">
+                        <img src="assets/images/electrician.jpg" alt="Electrician service" data-alt-en="Electrician service" data-alt-bn="ইলেকট্রিশিয়ান সেবা" loading="lazy">
+                    </div>
+
+                    <div class="service-card-content">
+                        <h3 data-en="Electrician" data-bn="ইলেকট্রিশিয়ান">Electrician</h3>
+
+                        <p data-en="Electrical installation and repair." data-bn="বৈদ্যুতিক স্থাপন ও মেরামত।">
+                            Electrical installation and repair.
+                        </p>
+
+                        <span class="card-link">
+                            <span data-en="Explore service" data-bn="সেবা দেখুন">Explore service</span>
+                            <span>↗</span>
+                        </span>
+                    </div>
+
+                </a>
+
+                <a class="service-card" href="pages/services.html?category=plumber">
+
+                    <div class="service-image">
+                        <img src="assets/images/plumber.jpg" alt="Plumber service" data-alt-en="Plumber service" data-alt-bn="প্লাম্বার সেবা" loading="lazy">
+                    </div>
+
+                    <div class="service-card-content">
+                        <h3 data-en="Plumber" data-bn="প্লাম্বার">Plumber</h3>
+
+                        <p data-en="Water pipes and plumbing solutions." data-bn="পানির পাইপ ও প্লাম্বিং সমাধান।">
+                            Water pipes and plumbing solutions.
+                        </p>
+
+                        <span class="card-link">
+                            <span data-en="Explore service" data-bn="সেবা দেখুন">Explore service</span>
+                            <span>↗</span>
+                        </span>
+                    </div>
+
+                </a>
+
+                <a class="service-card" href="pages/services.html?category=ac-repair">
+
+                    <div class="service-image">
+                        <img src="assets/images/ac-repair.jpg" alt="AC repair service" data-alt-en="AC repair service" data-alt-bn="এসি মেরামত সেবা" loading="lazy">
+                    </div>
+
+                    <div class="service-card-content">
+                        <h3 data-en="AC Repair" data-bn="এসি মেরামত">AC Repair</h3>
+
+                        <p data-en="AC servicing and installation." data-bn="এসি সার্ভিসিং ও স্থাপন।">
+                            AC servicing and installation.
+                        </p>
+
+                        <span class="card-link">
+                            <span data-en="Explore service" data-bn="সেবা দেখুন">Explore service</span>
+                            <span>↗</span>
+                        </span>
+                    </div>
+
+                </a>
+
+                <a class="service-card" href="pages/services.html?category=computer-repair">
+
+                    <div class="service-image">
+                        <img src="assets/images/computer-repair.jpg" alt="Computer repair service" data-alt-en="Computer repair service" data-alt-bn="কম্পিউটার মেরামত সেবা" loading="lazy">
+                    </div>
+
+                    <div class="service-card-content">
+                        <h3 data-en="Computer Repair" data-bn="কম্পিউটার মেরামত">Computer Repair</h3>
+
+                        <p data-en="Computer troubleshooting and repair." data-bn="কম্পিউটার সমস্যা সমাধান ও মেরামত।">
+                            Computer troubleshooting and repair.
+                        </p>
+
+                        <span class="card-link">
+                            <span data-en="Explore service" data-bn="সেবা দেখুন">Explore service</span>
+                            <span>↗</span>
+                        </span>
+                    </div>
+
+                </a>
+
+            </div>
+
         </section>
+
     </main>
 
 </body>
+
 </html>
