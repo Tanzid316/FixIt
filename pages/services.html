@@ -1,11 +1,11 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Services | FixIt</title>
+    <meta name="description" content="Explore FixIt local home and repair services.">
+    <title data-en="Services | FixIt" data-bn="সেবাসমূহ | FixIt">Services | FixIt</title>
     <link rel="stylesheet" href="../css/global.css">
     <link rel="stylesheet" href="../css/pages/services.css">
     <script src="../js/app.js" defer></script>
@@ -14,97 +14,100 @@
 <body>
 
     <header class="site-header">
-
-        <a href="../index.html" class="logo">FixIt.</a>
+        <a href="../index.html" class="brand" aria-label="FixIt Home">
+            <img src="../assets/images/fixit-logo.svg" alt="FixIt">
+        </a>
 
         <div class="header-actions">
-
             <nav class="navbar">
-                <a href="services.html" data-en="Services" data-bn="সেবাসমূহ">Services</a>
-                <a href="how-it-works.html" data-en="How It Works" data-bn="যেভাবে কাজ করে">How It Works</a>
-                <a href="register.html" data-en="Become a Provider" data-bn="সেবাদাতা হন">Become a Provider</a>
+                <a class="nav-link" href="../index.html" data-en="Home" data-bn="হোম">Home</a>
+                <a class="nav-link is-active" href="services.html" data-en="Services" data-bn="সেবাসমূহ">Services</a>
             </nav>
 
             <div class="language-selector">
-
                 <button class="language-button" id="languageButton" type="button" aria-expanded="false" aria-controls="languageMenu">
                     <span id="selectedLanguage">Language</span>
-                    <span aria-hidden="true">⌄</span>
+                    <span class="language-chevron" aria-hidden="true">⌄</span>
                 </button>
 
                 <div class="language-menu" id="languageMenu" hidden>
                     <button type="button" data-set-language="en">English</button>
                     <button type="button" data-set-language="bn">বাংলা</button>
                 </div>
-
             </div>
-
         </div>
-
     </header>
 
     <main>
-
         <section class="services-hero">
+            <p class="eyebrow" data-en="EXPLORE FIXIT" data-bn="FIXIT-এর সেবাসমূহ">EXPLORE FIXIT</p>
 
-            <p class="eyebrow" data-en="OUR SERVICES" data-bn="আমাদের সেবাসমূহ">
-                OUR SERVICES
-            </p>
+            <h1 data-en="Find the right service for every need." data-bn="আপনার প্রতিটি প্রয়োজনের জন্য সঠিক সেবা খুঁজুন।">Find the right service for every need.</h1>
 
-            <h1 data-en="Find the right service for every need." data-bn="আপনার প্রতিটি প্রয়োজনের জন্য সঠিক সেবা খুঁজুন।">
-                Find the right service for every need.
-            </h1>
-
-            <p data-en="Explore our professional local services." data-bn="আমাদের স্থানীয় পেশাদার সেবাসমূহ দেখুন।">
-                Explore our professional local services.
-            </p>
-
+            <p class="services-hero-description" data-en="Browse local professionals across essential home and repair services." data-bn="বাড়ি ও মেরামতের প্রয়োজনীয় সেবার জন্য স্থানীয় পেশাজীবীদের খুঁজে নিন।">Browse local professionals across essential home and repair services.</p>
         </section>
 
         <section class="services-content">
+            <div class="services-toolbar">
+                <h2 data-en="Service categories" data-bn="সেবার ক্যাটাগরি">Service categories</h2>
 
-            <div class="services-heading">
-                <h2 data-en="Popular Categories" data-bn="জনপ্রিয় ক্যাটাগরি">
-                    Popular Categories
-                </h2>
+                <div class="service-search">
+                    <input id="serviceSearch" type="search" data-placeholder-en="Search a service..." data-placeholder-bn="সেবা খুঁজুন..." placeholder="Search a service..." aria-label="Search services">
+                </div>
             </div>
+
+            <a id="clearCategoryFilter" class="clear-filter" href="services.html" data-en="Show all categories" data-bn="সব ক্যাটাগরি দেখুন" hidden>Show all categories</a>
 
             <div class="service-grid">
-
-                <article class="service-card">
-                    <img src="../assets/images/electrician.jpg" alt="Electrician service" loading="lazy">
-                    <h3 data-en="Electrician" data-bn="ইলেকট্রিশিয়ান">Electrician</h3>
-                    <p data-en="Electrical installation and repair." data-bn="বৈদ্যুতিক স্থাপন ও মেরামত।">Electrical installation and repair.</p>
+                <article class="service-card" data-service-card data-category="electrician" data-search-en="electrician electrical installation wiring switch repair" data-search-bn="ইলেকট্রিশিয়ান বৈদ্যুতিক স্থাপন তার সুইচ মেরামত">
+                    <div class="service-image">
+                        <img src="../assets/images/electrician.jpg" alt="Electrician service" data-alt-en="Electrician service" data-alt-bn="ইলেকট্রিশিয়ান সেবা" loading="lazy">
+                    </div>
+                    <div class="service-card-content">
+                        <h3 data-en="Electrician" data-bn="ইলেকট্রিশিয়ান">Electrician</h3>
+                        <p data-en="Electrical installation, wiring and repair." data-bn="বৈদ্যুতিক স্থাপন, তার সংযোগ ও মেরামত।">Electrical installation, wiring and repair.</p>
+                    </div>
                 </article>
 
-                <article class="service-card">
-                    <img src="../assets/images/plumber.jpg" alt="Plumber service" loading="lazy">
-                    <h3 data-en="Plumber" data-bn="প্লাম্বার">Plumber</h3>
-                    <p data-en="Water pipes and plumbing solutions." data-bn="পানির পাইপ ও প্লাম্বিং সমাধান।">Water pipes and plumbing solutions.</p>
+                <article class="service-card" data-service-card data-category="plumber" data-search-en="plumber plumbing water pipe tap sink leakage repair" data-search-bn="প্লাম্বার পানির পাইপ কল সিংক লিকেজ মেরামত">
+                    <div class="service-image">
+                        <img src="../assets/images/plumber.jpg" alt="Plumber service" data-alt-en="Plumber service" data-alt-bn="প্লাম্বার সেবা" loading="lazy">
+                    </div>
+                    <div class="service-card-content">
+                        <h3 data-en="Plumber" data-bn="প্লাম্বার">Plumber</h3>
+                        <p data-en="Water pipes, taps and plumbing solutions." data-bn="পানির পাইপ, কল ও প্লাম্বিং সমাধান।">Water pipes, taps and plumbing solutions.</p>
+                    </div>
                 </article>
 
-                <article class="service-card">
-                    <img src="../assets/images/ac-repair.jpg" alt="AC repair service" loading="lazy">
-                    <h3 data-en="AC Repair" data-bn="এসি মেরামত">AC Repair</h3>
-                    <p data-en="AC servicing and installation." data-bn="এসি সার্ভিসিং ও স্থাপন।">AC servicing and installation.</p>
+                <article class="service-card" data-service-card data-category="ac-repair" data-search-en="air conditioner ac repair servicing installation cooling" data-search-bn="এসি এয়ার কন্ডিশনার মেরামত সার্ভিসিং স্থাপন">
+                    <div class="service-image">
+                        <img src="../assets/images/ac-repair.jpg" alt="AC repair service" data-alt-en="AC repair service" data-alt-bn="এসি মেরামত সেবা" loading="lazy">
+                    </div>
+                    <div class="service-card-content">
+                        <h3 data-en="AC Repair" data-bn="এসি মেরামত">AC Repair</h3>
+                        <p data-en="Air conditioner servicing and installation." data-bn="এয়ার কন্ডিশনার সার্ভিসিং ও স্থাপন।">Air conditioner servicing and installation.</p>
+                    </div>
                 </article>
 
-                <article class="service-card">
-                    <img src="../assets/images/computer-repair.jpg" alt="Computer repair service" loading="lazy">
-                    <h3 data-en="Computer Repair" data-bn="কম্পিউটার মেরামত">Computer Repair</h3>
-                    <p data-en="Computer troubleshooting and repair." data-bn="কম্পিউটার সমস্যা সমাধান ও মেরামত।">Computer troubleshooting and repair.</p>
+                <article class="service-card" data-service-card data-category="computer-repair" data-search-en="computer laptop desktop repair troubleshooting software hardware" data-search-bn="কম্পিউটার ল্যাপটপ ডেস্কটপ মেরামত সফটওয়্যার হার্ডওয়্যার">
+                    <div class="service-image">
+                        <img src="../assets/images/computer-repair.jpg" alt="Computer repair service" data-alt-en="Computer repair service" data-alt-bn="কম্পিউটার মেরামত সেবা" loading="lazy">
+                    </div>
+                    <div class="service-card-content">
+                        <h3 data-en="Computer Repair" data-bn="কম্পিউটার মেরামত">Computer Repair</h3>
+                        <p data-en="Computer and laptop troubleshooting and repair." data-bn="কম্পিউটার ও ল্যাপটপের সমস্যা সমাধান ও মেরামত।">Computer and laptop troubleshooting and repair.</p>
+                    </div>
                 </article>
-
             </div>
 
+            <p class="no-results" id="noServicesFound" data-en="No matching services found. Try another search." data-bn="কোনো মিল পাওয়া যায়নি। অন্যভাবে খুঁজে দেখুন।" hidden>No matching services found. Try another search.</p>
         </section>
-
     </main>
 
     <footer class="site-footer">
-        <p data-en="© 2026 FixIt. All rights reserved." data-bn="© ২০২৬ FixIt. সর্বস্বত্ব সংরক্ষিত।">
-            © 2026 FixIt. All rights reserved.
-        </p>
+        <a href="../index.html" class="footer-brand">FixIt.</a>
+        <p data-en="Local services, made simpler." data-bn="স্থানীয় সেবা এখন আরও সহজ।">Local services, made simpler.</p>
+        <span data-en="© 2026 FixIt. All rights reserved." data-bn="© ২০২৬ FixIt. সর্বস্বত্ব সংরক্ষিত।">© 2026 FixIt. All rights reserved.</span>
     </footer>
 
 </body>

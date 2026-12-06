@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="82" viewBox="0 0 340 82" fill="none">
+    <rect x="2" y="6" width="70" height="70" rx="15" fill="#111111"/>
+    <path d="M17 38L37 20L57 38V61H17V38Z" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M30 61V44H44V61" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M49 28L57 20" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+    <text x="88" y="62" fill="#111111" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" letter-spacing="-3">FixIt.</text>
+</svg>
