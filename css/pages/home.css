@@ -352,3 +352,75 @@ html[lang="bn"] .home-services-title {
     letter-spacing: 0;
     line-height: 1.4;
 }
+
+.home-cta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    max-width: 1320px;
+    margin: 50px auto 80px;
+    padding: 55px 6%;
+    background: #111111;
+    color: #FFFFFF;
+}
+
+.home-cta .eyebrow {
+    color: #B8B8B8;
+}
+
+.home-cta h2 {
+    max-width: 650px;
+    margin: 0;
+    font-size: clamp(30px, 4vw, 48px);
+    line-height: 1.15;
+    letter-spacing: -2px;
+}
+
+.home-cta-description {
+    color: #CCCCCC;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.home-cta .button-light {
+    flex-shrink: 0;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.footer-links a {
+    color: var(--color-gray-700);
+    font-size: 12px;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: var(--color-black);
+}
+
+@media (max-width: 650px) {
+    .home-cta {
+        align-items: flex-start;
+        flex-direction: column;
+        margin: 40px 6% 60px;
+        padding: 35px 25px;
+    }
+
+    .home-cta h2 {
+        letter-spacing: -1px;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+}
+
+html[lang="bn"] .home-cta h2 {
+    letter-spacing: 0;
+    line-height: 1.4;
+}
