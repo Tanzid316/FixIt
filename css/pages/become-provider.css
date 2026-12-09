@@ -1,0 +1,197 @@
+
+.provider-hero {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 80px 6% 65px;
+}
+
+.provider-hero h1 {
+    max-width: 850px;
+    margin: 0;
+    font-size: clamp(42px, 6vw, 76px);
+    font-weight: 800;
+    letter-spacing: -3px;
+    line-height: 1.08;
+}
+
+.provider-hero-description {
+    max-width: 650px;
+    margin-top: 24px;
+    color: var(--color-gray-500);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.provider-registration {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: start;
+    gap: 65px;
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 65px 6% 90px;
+    border-top: 1px solid var(--color-gray-200);
+}
+
+.provider-intro h2 {
+    max-width: 500px;
+    margin: 0 0 40px;
+    font-size: clamp(30px, 4vw, 46px);
+    letter-spacing: -2px;
+    line-height: 1.15;
+}
+
+.provider-benefit {
+    display: flex;
+    gap: 20px;
+    padding: 22px 0;
+    border-top: 1px solid var(--color-gray-200);
+}
+
+.provider-benefit > span {
+    color: var(--color-gray-500);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.provider-benefit h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+}
+
+.provider-benefit p {
+    max-width: 390px;
+    margin: 0;
+    color: var(--color-gray-500);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.provider-form-panel {
+    padding: 35px;
+    border: 1px solid var(--color-gray-200);
+}
+
+.provider-form-heading {
+    margin-bottom: 28px;
+}
+
+.provider-form-heading h2 {
+    margin: 0;
+    font-size: 30px;
+    letter-spacing: -1px;
+}
+
+.provider-form-heading > p:last-child {
+    color: var(--color-gray-500);
+    font-size: 13px;
+}
+
+.provider-form {
+    display: grid;
+    gap: 20px;
+}
+
+.form-field {
+    display: grid;
+    gap: 9px;
+}
+
+.form-field label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 14px;
+    border: 1px solid var(--color-gray-200);
+    border-radius: 0;
+    outline: none;
+    background: var(--color-white);
+    color: var(--color-black);
+    font-size: 14px;
+}
+
+.form-field textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+    border-color: var(--color-black);
+}
+
+.provider-agreement {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: var(--color-gray-700);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.provider-agreement input {
+    margin-top: 3px;
+}
+
+.provider-submit {
+    width: 100%;
+    cursor: pointer;
+}
+
+.form-status {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.form-notice {
+    margin: 0;
+    color: var(--color-gray-500);
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+html[lang="bn"] .provider-hero h1,
+html[lang="bn"] .provider-intro h2 {
+    letter-spacing: 0;
+    line-height: 1.4;
+}
+
+@media (max-width: 850px) {
+    .provider-registration {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+}
+
+@media (max-width: 520px) {
+    .provider-hero {
+        padding-top: 55px;
+        padding-bottom: 45px;
+    }
+
+    .provider-hero h1 {
+        font-size: 42px;
+        letter-spacing: -1.5px;
+    }
+
+    .provider-registration {
+        padding-top: 45px;
+        padding-bottom: 60px;
+    }
+
+    .provider-form-panel {
+        padding: 22px;
+    }
+
+    .provider-form-heading h2 {
+        font-size: 25px;
+    }
+}
