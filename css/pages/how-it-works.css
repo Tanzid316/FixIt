@@ -1,0 +1,148 @@
+
+.how-hero {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 85px 6% 65px;
+}
+
+.how-hero h1 {
+    max-width: 850px;
+    margin: 0;
+    font-size: clamp(42px, 6vw, 76px);
+    font-weight: 800;
+    letter-spacing: -3px;
+    line-height: 1.08;
+}
+
+.how-hero-description {
+    max-width: 650px;
+    margin-top: 24px;
+    color: var(--color-gray-500);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.how-content {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 55px 6% 90px;
+    border-top: 1px solid var(--color-gray-200);
+}
+
+.how-section-heading {
+    margin-bottom: 40px;
+}
+
+.how-section-heading h2 {
+    margin: 0;
+    font-size: clamp(28px, 4vw, 42px);
+    letter-spacing: -1.5px;
+}
+
+.how-step-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.how-step {
+    padding-top: 24px;
+    border-top: 1px solid var(--color-black);
+}
+
+.how-step-number {
+    color: var(--color-gray-500);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.how-step h3 {
+    margin: 25px 0 12px;
+    font-size: 21px;
+}
+
+.how-step p {
+    max-width: 350px;
+    margin: 0;
+    color: var(--color-gray-500);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.provider-callout {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    max-width: 1200px;
+    margin: 0 auto 85px;
+    padding: 48px 6%;
+    background: var(--color-black);
+    color: var(--color-white);
+}
+
+.provider-callout .eyebrow {
+    color: #B8B8B8;
+}
+
+.provider-callout h2 {
+    max-width: 650px;
+    margin: 0;
+    font-size: clamp(28px, 4vw, 44px);
+    line-height: 1.2;
+    letter-spacing: -1.5px;
+}
+
+.provider-callout p:not(.eyebrow) {
+    max-width: 600px;
+    color: #CCCCCC;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.provider-callout .button {
+    flex-shrink: 0;
+}
+
+html[lang="bn"] .how-hero h1,
+html[lang="bn"] .how-section-heading h2,
+html[lang="bn"] .provider-callout h2 {
+    letter-spacing: 0;
+    line-height: 1.4;
+}
+
+@media (max-width: 800px) {
+    .how-step-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .provider-callout {
+        align-items: flex-start;
+        flex-direction: column;
+        margin-right: 6%;
+        margin-left: 6%;
+    }
+}
+
+@media (max-width: 520px) {
+    .how-hero {
+        padding-top: 60px;
+        padding-bottom: 45px;
+    }
+
+    .how-hero h1 {
+        font-size: 42px;
+        letter-spacing: -1.5px;
+    }
+
+    .how-content {
+        padding-top: 45px;
+        padding-bottom: 60px;
+    }
+
+    .provider-callout {
+        padding: 35px 25px;
+        margin-bottom: 60px;
+    }
+}
