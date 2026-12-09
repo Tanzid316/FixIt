@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-en="Become a Provider | FixIt" data-bn="সেবাদাতা হোন | FixIt">Become a Provider | FixIt</title>
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/pages/become-provider.css">
+    <script src="../js/app.js" defer></script>
+    <script src="../js/provider-form.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <a href="../index.html" class="brand"><b>FixIt.</b></a>
+
+        <div class="header-actions">
+
+            <nav class="navbar">
+                <a class="nav-link" href="services.html" data-en="Services" data-bn="সেবাসমূহ">Services</a>
+                <a class="nav-link" href="how-it-works.html" data-en="How It Works" data-bn="যেভাবে কাজ করে">How It Works</a>
+                <a class="nav-link is-active" href="become-provider.html" data-en="Become a Provider" data-bn="সেবাদাতা হন">Become a Provider</a>
+            </nav>
+
+            <div class="language-selector">
+
+                <button class="language-button" id="languageButton" type="button" aria-expanded="false" aria-controls="languageMenu">
+                    <span id="selectedLanguage">Language</span>
+                    <span class="language-chevron">⌄</span>
+                </button>
+
+                <div class="language-menu" id="languageMenu" hidden>
+                    <button type="button" data-set-language="en">English</button>
+                    <button type="button" data-set-language="bn">বাংলা</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <section class="provider-hero">
+
+            <p class="eyebrow" data-en="JOIN FIXIT" data-bn="FIXIT-এ যুক্ত হোন">
+                JOIN FIXIT
+            </p>
+
+            <h1 data-en="Turn your skills into opportunities." data-bn="আপনার দক্ষতাকে নতুন সুযোগে রূপান্তর করুন।">
+                Turn your skills into opportunities.
+            </h1>
+
+            <p class="provider-hero-description" data-en="Join FixIt as a service provider and introduce your professional services to local customers." data-bn="সেবাদাতা হিসেবে FixIt-এ যুক্ত হয়ে স্থানীয় গ্রাহকদের কাছে আপনার পেশাদার সেবা তুলে ধরুন।">
+                Join FixIt as a service provider and introduce your professional services to local customers.
+            </p>
+
+        </section>
+
+        <section class="provider-registration">
+
+            <div class="provider-intro">
+
+                <p class="eyebrow" data-en="WHY JOIN FIXIT?" data-bn="কেন FixIt-এ যুক্ত হবেন?">
+                    WHY JOIN FIXIT?
+                </p>
+
+                <h2 data-en="Grow your service business." data-bn="আপনার সেবার ব্যবসা এগিয়ে নিন।">
+                    Grow your service business.
+                </h2>
+
+                <div class="provider-benefit">
+
+                    <span>01</span>
+
+                    <div>
+                        <h3 data-en="Showcase Your Skills" data-bn="আপনার দক্ষতা তুলে ধরুন">
+                            Showcase Your Skills
+                        </h3>
+
+                        <p data-en="Create a profile to introduce your services and experience." data-bn="আপনার সেবা ও অভিজ্ঞতা তুলে ধরতে একটি প্রোফাইল তৈরি করুন।">
+                            Create a profile to introduce your services and experience.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="provider-benefit">
+
+                    <span>02</span>
+
+                    <div>
+                        <h3 data-en="Reach Local Customers" data-bn="স্থানীয় গ্রাহকদের কাছে পৌঁছান">
+                            Reach Local Customers
+                        </h3>
+
+                        <p data-en="Make your services discoverable to people looking for local professionals." data-bn="স্থানীয় পেশাজীবী খুঁজছেন এমন মানুষের কাছে আপনার সেবা তুলে ধরুন।">
+                            Make your services discoverable to people looking for local professionals.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="provider-benefit">
+
+                    <span>03</span>
+
+                    <div>
+                        <h3 data-en="Build Your Profile" data-bn="নিজের প্রোফাইল তৈরি করুন">
+                            Build Your Profile
+                        </h3>
+
+                        <p data-en="Present your service category, experience and service details." data-bn="আপনার সেবার ক্যাটাগরি, অভিজ্ঞতা ও বিস্তারিত তথ্য তুলে ধরুন।">
+                            Present your service category, experience and service details.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="provider-form-panel">
+
+                <div class="provider-form-heading">
+
+                    <p class="eyebrow" data-en="REGISTRATION" data-bn="নিবন্ধন">
+                        REGISTRATION
+                    </p>
+
+                    <h2 data-en="Provider Application" data-bn="সেবাদাতা আবেদন">
+                        Provider Application
+                    </h2>
+
+                    <p data-en="Enter your information below." data-bn="নিচে আপনার তথ্য প্রদান করুন।">
+                        Enter your information below.
+                    </p>
+
+                </div>
+
+                <form id="providerForm" class="provider-form">
+
+                    <div class="form-field">
+
+                        <label for="providerName" data-en="Full Name" data-bn="সম্পূর্ণ নাম">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="providerName"
+                            name="providerName"
+                            placeholder="Enter your full name"
+                            data-placeholder-en="Enter your full name"
+                            data-placeholder-bn="আপনার সম্পূর্ণ নাম লিখুন"
+                            required
+                            minlength="2"
+                        >
+
+                    </div>
+
+                    <div class="form-field">
+
+                        <label for="providerEmail" data-en="Email Address" data-bn="ইমেইল ঠিকানা">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="providerEmail"
+                            name="providerEmail"
+                            placeholder="Enter your email"
+                            data-placeholder-en="Enter your email"
+                            data-placeholder-bn="আপনার ইমেইল লিখুন"
+                            required
+                        >
+
+                    </div>
+
+                    <div class="form-field">
+
+                        <label for="providerPhone" data-en="Phone Number" data-bn="ফোন নম্বর">
+                            Phone Number
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="providerPhone"
+                            name="providerPhone"
+                            placeholder="Enter your phone number"
+                            data-placeholder-en="Enter your phone number"
+                            data-placeholder-bn="আপনার ফোন নম্বর লিখুন"
+                            required
+                        >
+
+                    </div>
+
+                    <div class="form-field">
+
+                        <label for="providerService" data-en="Service Category" data-bn="সেবার ক্যাটাগরি">
+                            Service Category
+                        </label>
+
+                        <select id="providerService" name="providerService" required>
+
+                            <option value="" disabled selected data-en="Select your service" data-bn="আপনার সেবা নির্বাচন করুন">
+                                Select your service
+                            </option>
+
+                            <option value="electrician" data-en="Electrician" data-bn="ইলেকট্রিশিয়ান">Electrician</option>
+
+                            <option value="plumber" data-en="Plumber" data-bn="প্লাম্বার">Plumber</option>
+
+                            <option value="ac-repair" data-en="AC Technician" data-bn="এসি টেকনিশিয়ান">AC Technician</option>
+
+                            <option value="computer-repair" data-en="Computer Repair" data-bn="কম্পিউটার মেরামত">Computer Repair</option>
+
+                            <option value="cleaning" data-en="Cleaning" data-bn="পরিষ্কার-পরিচ্ছন্নতা">Cleaning</option>
+
+                            <option value="other" data-en="Other Services" data-bn="অন্যান্য সেবা">Other Services</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-field">
+
+                        <label for="providerLocation" data-en="Your Location" data-bn="আপনার অবস্থান">
+                            Your Location
+                        </label>
+
+                        <input
+                            type="text"
+                            id="providerLocation"
+                            name="providerLocation"
+                            placeholder="Enter your city or area"
+                            data-placeholder-en="Enter your city or area"
+                            data-placeholder-bn="আপনার শহর বা এলাকার নাম লিখুন"
+                            required
+                        >
+
+                    </div>
+
+                    <div class="form-field">
+
+                        <label for="providerExperience" data-en="Work Experience" data-bn="কাজের অভিজ্ঞতা">
+                            Work Experience
+                        </label>
+
+                        <select id="providerExperience" name="providerExperience" required>
+
+                            <option value="" disabled selected data-en="Select experience" data-bn="অভিজ্ঞতা নির্বাচন করুন">
+                                Select experience
+                            </option>
+
+                            <option value="less-than-1" data-en="Less than 1 year" data-bn="১ বছরের কম">Less than 1 year</option>
+
+                            <option value="1-3" data-en="1–3 years" data-bn="১–৩ বছর">1–3 years</option>
+
+                            <option value="3-5" data-en="3–5 years" data-bn="৩–৫ বছর">3–5 years</option>
+
+                            <option value="5-plus" data-en="5+ years" data-bn="৫ বছরের বেশি">5+ years</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-field">
+
+                        <label for="providerDescription" data-en="About Your Service" data-bn="আপনার সেবা সম্পর্কে">
+                            About Your Service
+                        </label>
+
+                        <textarea
+                            id="providerDescription"
+                            name="providerDescription"
+                            rows="4"
+                            placeholder="Describe your services and skills"
+                            data-placeholder-en="Describe your services and skills"
+                            data-placeholder-bn="আপনার সেবা ও দক্ষতা সম্পর্কে লিখুন"
+                            required
+                            minlength="10"
+                        ></textarea>
+
+                    </div>
+
+                    <label class="provider-agreement">
+                        <input type="checkbox" id="providerAgreement" required>
+                        <span data-en="I confirm that the information provided is accurate." data-bn="আমি নিশ্চিত করছি যে দেওয়া তথ্য সঠিক।">
+                            I confirm that the information provided is accurate.
+                        </span>
+                    </label>
+
+                    <button type="submit" class="button button-primary provider-submit" data-en="Submit Application" data-bn="আবেদন জমা দিন">
+                        Submit Application
+                    </button>
+
+                    <p class="form-status" id="providerFormStatus" role="status" aria-live="polite"></p>
+
+                    <p class="form-notice" data-en="Prototype form: your information is not sent or stored. Backend registration will be added later." data-bn="এটি প্রোটোটাইপ ফর্ম: আপনার তথ্য পাঠানো বা সংরক্ষণ করা হচ্ছে না। পরবর্তীতে Backend যুক্ত করা হবে।">
+                        Prototype form: your information is not sent or stored. Backend registration will be added later.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <a href="../index.html" class="footer-brand">FixIt.</a>
+
+        <p data-en="Local services, made simpler." data-bn="স্থানীয় সেবা এখন আরও সহজ।">
+            Local services, made simpler.
+        </p>
+
+        <span data-en="© 2026 FixIt. All rights reserved." data-bn="© ২০২৬ FixIt. সর্বস্বত্ব সংরক্ষিত।">
+            © 2026 FixIt. All rights reserved.
+        </span>
+
+    </footer>
+
+</body>
+
+</html>
